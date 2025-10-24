@@ -469,7 +469,7 @@
                     levelDisplay.textContent = level;
                     updateLifeProgress();
                     
-                    if (level % 10 === 0) {
+                    if (level % 5 === 0) {
                         addExtraLife();
                     } else {
                         levelAnnounce.textContent = `¡NIVEL ${level}!`;
@@ -520,4 +520,5 @@
         }
     </script>
 </body>
+
 </html>
